@@ -16,3 +16,13 @@
 - **Goal:** Read a file named '--spaces in this filename--' in the home directory.
 - **Command:** ` cat "./--spaces in this filename--" ` (or ` cat --"--spaces in this filename--"`)
 - **Takeaway:** Filenames with spaces need quotes so the shell doesn't split them into separate arguments, and leading `--` needs `--` or `./` so the command doesn't mistake the filename for a flag.
+
+## Level 3 → Level 4
+- **Goal:** Find and read a hidden file inside the `inhere` directory.
+- **Commands:** `cd inhere && ls -la` then `cat ...Hiding-From-You`
+- **Takeaway:** Hidden files start with `.` and require `-a` with `ls` to view; also check the current working directory (`pwd`) before referencing files inside subfolders.
+
+## Level 4 → Level 5
+- **Goal:** Find the single human-readable file among multiple files inside `inhere`.
+- **Commands:** `file ./* | grep -i "text"` and `cat "./<filename>"`
+- **Takeaway:** `file` identifies file types (`ASCII text` vs. `data`) without guessing via `cat`, and `./` safely handles filenames starting with `-`.
