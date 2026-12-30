@@ -26,3 +26,15 @@
 - **Goal:** Find the single human-readable file among multiple files inside `inhere`.
 - **Commands:** `file ./* | grep -i "text"` and `cat "./<filename>"`
 - **Takeaway:** `file` identifies file types (`ASCII text` vs. `data`) without guessing via `cat`, and `./` safely handles filenames starting with `-`.
+
+## Level 5 -> Level 6
+- **Goal:** The password for the next level is stored in a file somewhere under the inhere directory and has all of the following properties: human-readable; 1033 bytes in size; not executable
+- **Commands:** ` find inhere -type f -size 1033c ! -executable `
+- **Takeaways**
+-type f: filters for regular files only (ignores directories).
+
+-size: 1033c searches for an exact size of 1033 bytes (c = bytes).
+
+! -executable: excludes executable files.
+
+file: confirms whether a file is ASCII text or binary before reading it.
