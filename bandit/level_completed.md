@@ -2,9 +2,9 @@
 
 - **Goal:** Connect to the remote OverTheWire Linux server over SSH and read the file in the home directory to get the password for Level 1.
 - **Commands Used:**
-  - `ssh bandit0@bandit.labs.overthewire.org -p 2220` — connected to the remote server on port 2220.
+  - `ssh bandit0@bandit.labs.overthewire.org -p 2220` — connects to the server.
   - `ls` — listed files in the current directory (`readme`).
-  - `cat readme` — printed the contents of the `readme` file.
+  - `cat readme` — print the contents of the `readme` file.
 - **Takeaway:** Learned how SSH host key verification works on first connection, and practiced basic Linux file navigation (`ls`, `cat`).
 
 ## Level 1 → Level 2
@@ -37,4 +37,3 @@
 
 ! -executable: excludes executable files.
 
-file: confirms whether a file is ASCII text or binary before reading it.
